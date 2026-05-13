@@ -1,0 +1,35 @@
+{
+  "name": "grade-review-signature-printer",
+  "version": "1.0.0",
+  "description": "等级评审多部门会签进度打印台",
+  "type": "module",
+  "main": "dist/cli/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli/index.js",
+    "dev": "tsc && node dist/cli/index.js",
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "keywords": [
+    "grade-review",
+    "signature",
+    "hospital",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ascii-table": "^0.0.9",
+    "better-sqlite3": "^12.10.0",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "inquirer": "^13.4.3",
+    "ora": "^9.4.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/commander": "^2.12.0",
+    "@types/node": "^25.7.0",
+    "typescript": "^6.0.3"
+  }
+}
